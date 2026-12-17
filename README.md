@@ -1,2 +1,18 @@
-# cluster-test-toolkit
-Commonly used test tools and scripts for firmware and cluster testing
+# Cluster Test Toolkit
+
+`cluster-test-toolkit` 是一个面向服务器集群和固件验证场景的测试工具仓库，用于集中维护日常测试中常用的脚本、工具及相关说明。
+
+本仓库主要服务于以下工作：
+
+- 集群节点的批量测试与状态检查；
+- BIOS、BMC 等固件的功能验证；
+- Linux 环境下的串口调试与日志采集；
+- 常用测试流程的自动化和复用。
+
+通过统一管理测试工具和脚本，可以减少重复操作，规范测试流程，并提高问题定位与测试执行效率。
+
+> 项目正在持续完善中，后续将逐步补充各工具的使用方法和测试示例。
+
+## License
+
+本项目的许可信息请参见 [LICENSE](LICENSE)。
